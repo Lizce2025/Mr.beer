@@ -1,0 +1,19 @@
+<div class="container">
+  <header>
+    <h1>🍽️ Restaurante MR.BEER</h1>
+    <nav>
+      <!-- Ya no usamos [routerLinkActiveOptions] para evitar el error si la configuración no estaba completa -->
+      <a routerLink="/" routerLinkActive="active">Inicio</a>
+      <a routerLink="/menu" routerLinkActive="active">Menú</a>
+      <a routerLink="/productos" routerLinkActive="active">Productos</a>
+      <a routerLink="/contacto" routerLinkActive="active">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Esta etiqueta cargará el contenido de Inicio, Menú, Productos o Contacto -->
+  <router-outlet></router-outlet>
+
+  <footer>
+    <p>© 2025 Restaurante MR.BEER - Itauguá</p>
+  </footer>
+</div>
